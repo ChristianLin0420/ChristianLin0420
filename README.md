@@ -1,79 +1,102 @@
-<h1 align="center">Hi 👋, I'm Christian Lin</h1>
-<h3 align="center">A passionate Machine Learning Engineer and Researcher from Taiwan</h3>
+The preview now follows GitHub's theme (light/dark), and the banner ships as two SVGs swapped by prefers-color-scheme.
 
-![Hey there, I'm Cyristian!](https://media.giphy.com/media/MzTSvteIW8kzsPj9pk/giphy.gif)
+Three files to commit: README.md, assets/header-light.svg, assets/header-dark.svg.
 
-## WHO AM I ?
-Passionate and dedicated Machine Learning Engineer, specializing in developing scalable ML solutions. Proficient in tackling complex challenges through efficient problem-solving. Experienced in both research
-and practical applications, with a strong focus on collaboration to drive innovative outcomes.
-
-## MY EXPERIENCES
-### Machine Learning Engineer, NVIDIA --- 2025.Mar - Present
-- Finetuned various VLM including NVILA, Qwen2.5VL, and LlAVA using GRPO on video understanding tasks,
-especially industrial aspects with 54% improvement especially on instance actions.
-- Utilized temporal grounding model LITA for few shot video fine-tuning on industrial datasets using reinforcement
-learning policy optimization methods and gained the IOU with 35%.
-
-## Machine Learning Engineer Intern, Google --- 2023.Jul - 2023.Oct
-- Developed a Convolutional-Recurrent model using C++ and Python for touchpad gesture and mouse movement
-recognition, and applied TensorRT to optimize and deploy the model to internal tools with real-time response.
-- Achieved an impressive average accuracy of 98% with the proposed classification model with low memory usage.
-- Leveraged Tensorflow's C++ API for end-to-end processes: from dataset curation, model design, model
-optimization, model deployment. The pipeline can be migrated to various scenarios for quick development.
-
-## Cloud Solution Architect Intern, Microsoft --- 2022.Aug - 2023.Jun
-- Integrated Azure Cognitive Service with PoC for cost-effectiveness and efficiency to meet customer needs.
-- Finetuned Large-Language Models (Opt-models) utilizing the DeepSpeed framework on proprietary enterprise
-datasets, enhancing production efficiency for internal applications.
-- Incorporated Azure OpenAI services (GPT-3.5, GPT-4) into Microsoft Teams and conducted finetuning using client-
-provided datasets, bolstering communication efficacy.
-
-## ELSA Laboratory Researcher, NTHU --- 2021.Sep - 2024.Dec
-- Developed "Transfermer," a novel Transformer-based MARL framework achieving 50% improved training efficiency
-- Integrated few-shot and zero-shot learning techniques into pre-trained Multi-agent Reinforcement Learning models
-
-## HMI Laboratory Researcher, NTHU --- 2020.Sep - 2022.Aug
-- Advanced brain signal simulation using GPT2 model, achieving 25% improved accuracy
-- Developed innovative GPT2xCNN architecture for enhanced signal generation quality
-
-## PUBLICATIONS
-"HGAP: Boosting Permutation Invariant and Permutation Equivariant in Multi-Agent Reinforcement Learning via Graph Attention Network" (ICML 2024, First Author)
-
-## CURRENT WORKS & CONTACT INFORMATION
-
-- 🌱 I’m currently learning **Multi-agent reinforcement learning, Robotic control and Deep learning**
-
-- 👨‍💻 All of my projects are available at [https://github.com/ChristianLin0420](https://github.com/ChristianLin0420)
-
-- 💬 Ask me about **Artificial Intelligence**
-
-- 📫 How to reach me **crlc112358@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/1Wo7asiI1xl6x8zAvql2R1EpF1esoVMRu/view?usp=sharing](https://drive.google.com/file/d/1Wo7asiI1xl6x8zAvql2R1EpF1esoVMRu/view?usp=sharing)
-
-## CERTIFICATIONS
-
-- Deep Learning Specialization (DeepLearning.AI)
-- TensorFlow: Advanced Techniques Specialization (DeepLearning.AI)
-- Getting Started with Accelerated Computing in CUDA C/C++ (Nvidia)
-- Project Management Specialization (Google)
-
-- **Love to learn neuroscience in order to create a real AI!!!!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/bor jiun lin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bor jiun lin" height="30" width="40" /></a>
-<a href="https://fb.com/christian lin （林柏均）" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="christian lin （林柏均）" height="30" width="40" /></a>
-<a href="https://instagram.com/imchristianbutnotchristian" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="imchristianbutnotchristian" height="30" width="40" /></a>
-<a href="https://medium.com/christianlin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="christianlin" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/christianlin_0420" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="christianlin_0420" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+    <img src="./assets/header-light.svg" alt="Bor Jiun Lin — Machine Learning Engineer" width="100%" />
+  </picture>
 </p>
 
-## PROFICIENCY
+<p align="center">
+  <a href="https://christianlin0420.github.io/portfolio/index.html"><b>Portfolio</b></a> ·
+  <a href="https://christianlin0420.github.io/portfolio/papers.html"><b>Papers</b></a> ·
+  <a href="https://christianlin0420.github.io/portfolio/gallery.html"><b>Gallery</b></a> ·
+  <a href="mailto:crlc112358@gmail.com"><b>Email</b></a>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=christianlin0420&show_icons=true&locale=en&layout=compact" alt="christianlin0420" /></p>
+I work on vision-language-action models and learned world models — systems that build an internal picture of a scene and use it to decide what to do next. Most of my time goes to reinforcement learning in simulation, and to the question of whether any of it survives contact with a real robot.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=christianlin0420&show_icons=true&locale=en" alt="christianlin0420" /></p>
+Outside of that I photograph landscapes: weather, light, ice, moss. Same interest, really — watching a system change state and trying to be there at the right moment.
+
+<br />
+
+## `01` — Career
+
+**VLA / WAM Engineer** · Robot Era · `2026.09 – present`
+<sub>Building vision-language-action and world-action models for humanoid platforms. Long-horizon manipulation and cross-embodiment transfer.</sub>
+
+**Machine Learning Engineer** · NVIDIA · `2025.03 – 2026.09`
+<sub>Fine-tuned VLMs (NVILA, Qwen2.5-VL, LLaVA) with GRPO on industrial video understanding, +54% on instance action recognition. Few-shot video fine-tuning of the temporal-grounding model LITA with PPO / GRPO / GSPO, +35% IoU. Raised Cosmos-Reason 1.1 multi-action recognition to 97% via dynamic frame sampling and question augmentation, on limited data.</sub>
+
+**Machine Learning Engineer Intern** · Google · `2023.07 – 2023.10`
+<sub>Built a convolutional-recurrent model in C++ and Python for touchpad-gesture and mouse-movement recognition, deployed to internal tools with TensorRT for real-time response. ~98% average accuracy at low memory usage, with the full pipeline — curation, design, optimisation, deployment — through TensorFlow's C++ API.</sub>
+
+**Cloud Solution Architect Intern** · Microsoft · `2022.08 – 2023.06`
+<sub>Integrated Azure Cognitive Services into customer proofs-of-concept. Fine-tuned OPT models with DeepSpeed on proprietary enterprise datasets. Brought Azure OpenAI (GPT-3.5, GPT-4) into Microsoft Teams with client-provided fine-tuning data.</sub>
+
+<br />
+
+## `02` — Education
+
+| Degree | School | When |
+|---|---|---|
+| **MSc Computer Science** | National Tsing Hua University | 2022 – 2024 |
+| **Exchange Scholar** | UCLA | 2024 |
+| **BSc Computer Science** | National Tsing Hua University | 2018 – 2022 |
+
+<br />
+
+## `03` — Papers
+
+**The Lie We Tell: Correcting the Euclidean Fallacy in Vision Language Action Policies via Score Matching on Tangent Space**
+`ICML 2026` [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.01847)
+<sub>A manipulation diffusion policy that diffuses in the Lie algebra se(3) instead of Euclidean space, so every intermediate sample stays a valid pose. CALVIN ABC→D chain length 3.27 → 3.51.</sub>
+
+**Dynamic Context Adapters: Efficiently Infusing History into Vision-and-Language Models**
+`ICPR 2026` [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2608.10525)
+<sub>Per-layer adapters fed by a fixed-size compressed memory, giving a frozen VLM temporal history at constant attention cost. +7.1% success rate on VLN-CE R2R Val-Unseen.</sub>
+
+**HAQO: Heterogeneous Agent Q-weighted Policy Optimization**
+`ICLR 2026` [![OpenReview](https://img.shields.io/badge/OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=kPrvXjUZPG)
+<sub>Q-weighted variational surrogate that extends trust-region updates to policies with intractable log-likelihoods, with a monotone improvement guarantee.</sub>
+
+**EDELINE: Enhancing Memory in Diffusion-based World Models via Linear-Time Sequence Modeling**
+`NeurIPS 2025 Spotlight` [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.00466) [![OpenReview](https://img.shields.io/badge/OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=ph1V6n7BSv) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LJH-coding/EDELINE)
+<sub>A Mamba state-space recurrent embedding conditioning a diffusion next-frame predictor. 1.87× human-normalised score on Atari 100k.</sub>
+
+**HGAP: Boosting Permutation Invariant and Permutation Equivariant in Multi-Agent RL via Graph Attention**
+`ICML 2024` [![Paper](https://img.shields.io/badge/Paper-0B5394?style=flat-square)](https://proceedings.mlr.press/v235/lin24m.html) [![Code](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ChristianLin0420/HGAP)
+<sub>Graph-attention agent network that is permutation-invariant and -equivariant by construction, and can reason about entities currently out of view.</sub>
+
+<br />
+
+## `04` — Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-004482?style=for-the-badge&logo=c&logoColor=A8B9CC) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+**Modelling**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-2B2B2B?style=for-the-badge&logo=huggingface&logoColor=FFD21E) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Training & serving**
+
+![CUDA](https://img.shields.io/badge/CUDA-2B2B2B?style=for-the-badge&logo=nvidia&logoColor=white) ![TensorRT](https://img.shields.io/badge/TensorRT-2B2B2B?style=for-the-badge&logo=nvidia&logoColor=white) ![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0F6CBD?style=for-the-badge&logo=microsoft&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-202020?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+**Methods I reach for**
+
+`MARL` `RL` `VLA` `WAM` `GRPO` `PPO` `GSPO` `Diffusion policies` `Mamba / SSM` `Graph attention` `Sim-to-real` `Isaac Sim`
+
+<br />
+
+---
+
+<p align="center">
+  <a href="mailto:crlc112358@gmail.com"><code>crlc112358@gmail.com</code></a>
+</p>
