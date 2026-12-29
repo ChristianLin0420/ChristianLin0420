@@ -49,6 +49,14 @@ Outside of that I photograph landscapes: weather, light, ice, moss. Same interes
 
 ## ![03](https://img.shields.io/badge/03-6E56E8?style=flat-square) — Papers
 
+**MAGPIE: Memory-augmented Affordance Grounding via Point-cloud Instance Selection**<br />
+![ICLR 2027](https://img.shields.io/badge/ICLR%202027%20Submission-2B2B2B?style=flat-square) [![OpenReview](https://img.shields.io/badge/OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=7l7yCCeSYj)<br />
+<sub>A language-guided 3D affordance grounding framework that resolves instance ambiguity through relational reasoning over point-cloud candidates. SceneFun3D mIoU 14.2 → 22.3 over AffordBot-72B, with only 5.05M trainable parameters.</sub>
+
+**MEMOIR: Region-Level Graph Memory for Long-Term Video Object Segmentation**<br />
+![ICLR 2027](https://img.shields.io/badge/ICLR%202027%20Submission-2B2B2B?style=flat-square) [![OpenReview](https://img.shields.io/badge/OpenReview-8C1B13?style=flat-square)](https://openreview.net/forum?id=9kGzeI4Wgn)<br />
+<sub>A training-free graph memory that replaces frame-level storage with region-level evidence and selectively retrieves historical appearances to recover objects after prolonged occlusion. LVOSv2 J&F 88.8 → 90.1; reappearance score +8.9 points after absences longer than 8s.</sub>
+
 **The Lie We Tell: Correcting the Euclidean Fallacy in Vision Language Action Policies via Score Matching on Tangent Space**<br />
 ![ICML 2026](https://img.shields.io/badge/ICML%202026-2B2B2B?style=flat-square) [![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2606.01847)<br />
 <sub>A manipulation diffusion policy that diffuses in the Lie algebra se(3) instead of Euclidean space, so every intermediate sample stays a valid pose. CALVIN ABC→D chain length 3.27 → 3.51.</sub>
